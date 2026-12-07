@@ -27,3 +27,5 @@ RDMA が ¥34,596.00 から、16 × ¥5.8125 × 744 = ¥69,192.00 になりま�
 PAYG で BYOL が使えず、License Included になる場合
 ECPU が、12.5085 の BYOL 単価から 52.08 の License Included 単価に変わります。
 ECPU 分が ¥74,450.59 から、8 × ¥52.08 × 744 = ¥309,980.16 になります。
+
+https://www.oracle.com/cloud/azure/oracle-database-at-azure/faq/
